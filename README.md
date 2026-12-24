@@ -1,6 +1,6 @@
 # 🎓 NALI 2026: New Academia Learning Innovation
 
-<p align="center">   <img src="https://img.shields.io/badge/UTM-NALI_2026-blue?style=for-the-badge&logo=academia" />   <img src="https://img.shields.io/badge/Theme-Human--AI_Synergy-purple?style=for-the-badge" />   <img src="https://img.shields.io/badge/SECP1513-Technology_&_Information_System-green?style=for-the-badge" /> </p>
+<p align="center">   <img src="https://img.shields.io/badge/UTM-NALI_2026-blue?style=for-the-badge" />   <img src="https://img.shields.io/badge/Theme-Human--AI_Synergy-purple?style=for-the-badge" />   <img src="https://img.shields.io/badge/SECP1513-Technology_&_Information_System-green?style=for-the-badge" /> </p>
 
 ### Theme: Human-AI Synergy in Pedagogy
 
