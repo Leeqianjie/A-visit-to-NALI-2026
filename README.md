@@ -62,7 +62,7 @@ During NALI 2026, I explored five innovative projects demonstrating how technolo
 
 ### 🌊 01. SeaClear
 
-<badge color="info">Marine Data Analysis\</badge> \<badge color="success">MATLAB\</badge>
+<badge color="info">Marine Data Analysis</badge> <badge color="success">MATLAB\</badge>
 
 **Lead Innovator:** Dr. Nurfazira Mohamed Fadil & Team
 
@@ -85,7 +85,7 @@ This project demonstrated how programming and data analysis can be applied beyon
 
 ### 🧩 02. Design-Switch-Mark & Flexible Vodcast
 
-<badge color="discovery">Interactive Learning\</badge> \<badge color="success">AI-Assisted Content\</badge>
+<badge color="discovery">Interactive Learning</badge> <badge color="success">AI-Assisted Content\</badge>
 
 **Lead Innovator:** ChM Dr. Nur-Fadhilah Mazlan
 
@@ -108,7 +108,7 @@ AI can support the creation of educational materials, but human verification rem
 
 ### 🤖 03. AI Math Detective
 
-<badge color="info">Artificial Intelligence\</badge> \<badge color="warning">Critical Thinking\</badge>
+<badge color="info">Artificial Intelligence</badge> <badge color="warning">Critical Thinking\</badge>
 
 **Lead Innovator:** Dr. Hafizah Farhah Saipan Saipol (MJIIT)
 
@@ -131,7 +131,7 @@ Artificial Intelligence is not always correct. Users must develop critical think
 
 ### 🎤 04. PITCH Framework
 
-<badge color="discovery">Human-AI Collaboration\</badge> \<badge color="success">Student Assessment\</badge>
+<badge color="discovery">Human-AI Collaboration</badge> <badge color="success">Student Assessment\</badge>
 
 **Lead Innovator:** Dr. Mazilah Abdullah & Team (FM)
 
@@ -154,7 +154,7 @@ AI can assist students in preparing academic work, but students must still under
 
 ### 📚 05. QDBS PBD
 
-<badge color="info">Digital Assessment\</badge> \<badge color="success">Information Management\</badge>
+<badge color="info">Digital Assessment</badge> <badge color="success">Information Management\</badge>
 
 **Lead Innovator:** Cikgu Adifazrun bin Mohamad & Team
 
@@ -228,7 +228,7 @@ Through exploring different innovations, I gained a broader perspective on human
 This experience has motivated me to continue learning, improving my technical skills, and exploring how technology can be used to solve real-world challenges.
 
 <p align="center">
-&#x20; \<b>✨ Learning Today, Innovating Tomorrow. ✨\</b>
+<b>✨ Learning Today, Innovating Tomorrow. ✨\</b>
 </p>
 
 ---
