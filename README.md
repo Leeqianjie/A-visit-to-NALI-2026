@@ -215,7 +215,7 @@ Here are some photographs and materials from my participation in NALI 2026.
 
 ## 🎬 NALI 2026 Video Presentation
 
-<p align="center">   \<b>▶ Watch My NALI 2026 Video Presentation\</b>   \<br>\<br>   \<a href="[https://www.youtube.com/watch?v=xc81q9h_72k](https://www.youtube.com/watch?v=xc81q9h_72k)">     \<img src="[https://img.shields.io/badge/▶\_WATCH_ON_YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/▶_WATCH_ON_YOUTUBE-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="Watch on YouTube">   \</a>   \<br>\<br>   \<i>Click the button above to watch my video presentation.\</i> \</p>
+<p align="center">   <b>▶ Watch My NALI 2026 Video Presentation</b>   <br>\<br>   <a href="[https://www.youtube.com/watch?v=xc81q9h_72k](https://www.youtube.com/watch?v=xc81q9h_72k)">     <img src="[https://img.shields.io/badge/▶_WATCH_ON_YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/▶_WATCH_ON_YOUTUBE-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="Watch on YouTube">   </a>   <br><br>   <i>Click the button above to watch my video presentation.</i> </p>
 
 ---
 
